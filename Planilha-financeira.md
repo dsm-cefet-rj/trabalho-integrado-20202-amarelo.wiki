@@ -1,1 +1,0 @@
-[![2021-03-08-1.png](https://i.postimg.cc/dVD6BRVL/2021-03-08-1.png)](https://postimg.cc/bZc1Ytbh)
