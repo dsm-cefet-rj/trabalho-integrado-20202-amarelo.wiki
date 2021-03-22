@@ -1,1 +1,1 @@
-![](https://cdn.discordapp.com/attachments/454348266566320129/821127732590149702/EAP_Gestao.png)
+![](https://cdn.discordapp.com/attachments/763132830603411456/823635206321340456/Trab_mozao.png)
