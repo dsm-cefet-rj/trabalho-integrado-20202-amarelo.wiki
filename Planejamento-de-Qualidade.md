@@ -6,7 +6,7 @@ Identificação de clientes
 
 Como a qualidade será gerenciada?
  O software devera conter uma aba para sugestões de usuários para que possamos melhorar a comunicação com o usuário final assim suprindo a necessidade do cliente.
-A equipe poderia elaborar um histograma de frequência de uso do software pelo número de usuários.
+
 
 
 
