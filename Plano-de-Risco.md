@@ -1,1 +1,1 @@
-![](https://media.discordapp.net/attachments/454348266566320129/828719249924947998/planoDeRisco.png?width=951&height=559)
+![](https://cdn.discordapp.com/attachments/454348266566320129/831267667499024404/unknown.png)
